@@ -1,0 +1,32 @@
+[0m12:28:02.830421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000166F6512300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000166F6437080>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000166F64377D0>]}
+
+
+============================== 12:28:02.866003 | ccf97522-26b4-4985-96a0-2b4e224b1476 ==============================
+[0m12:28:02.866003 [info ] [MainThread]: Running with dbt=1.11.2
+[0m12:28:02.866003 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\nikhi\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:28:08.534609 [debug] [MainThread]: Starter project path: C:\Users\nikhi\Downloads\PROJECT\.venv\Lib\site-packages\dbt\include\starter_project
+[0m12:28:08.578167 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:28:08.578167 [info ] [MainThread]: Setting up your profile.
+[0m12:28:20.655093 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m12:28:20.655093 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m12:28:20.655093 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m12:29:39.678856 [info ] [MainThread]: Profile dbt_project written to C:\Users\nikhi\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:29:39.688740 [debug] [MainThread]: Command `dbt init` succeeded at 12:29:39.688740 after 97.00 seconds
+[0m12:29:39.689859 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000166F6627DA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001668A22A4B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001668CCD8A10>]}
+[0m12:29:39.692001 [debug] [MainThread]: Flushing usage events
+[0m12:29:40.787350 [debug] [MainThread]: An error was encountered while trying to flush usage events
